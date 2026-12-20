@@ -1,0 +1,32 @@
+[ 5083.364641] SBPIPE-MARK 20261214_184634 T00
+[ 5083.419170] sbpipe_bug_sleeplock: registered sbpipe0..sbpipe1 (major=248, capacity=4096) [BUGGY BUILD: sleeps holding lock]
+[ 5083.436038] SBPIPE-MARK 20261214_184634 T01
+[ 5083.460780] SBPIPE-MARK 20261214_184634 T02
+[ 5083.484790] SBPIPE-MARK 20261214_184634 T03
+[ 5083.510885] SBPIPE-MARK 20261214_184634 T04
+[ 5093.538724] SBPIPE-MARK 20261214_184634 T05
+[ 5103.566791] SBPIPE-MARK 20261214_184634 T06
+[ 5103.599593] SBPIPE-MARK 20261214_184634 T07
+[ 5113.625305] SBPIPE-MARK 20261214_184634 T08
+[ 5123.641326] SBPIPE-MARK 20261214_184634 T09
+[ 5123.669254] SBPIPE-MARK 20261214_184634 T10
+[ 5138.704794] SBPIPE-MARK 20261214_184634 T11
+[ 5138.741172] SBPIPE-MARK 20261214_184634 T12
+[ 5139.385000] SBPIPE-MARK 20261214_184634 T13
+[ 5149.406958] SBPIPE-MARK 20261214_184634 T17
+[ 5193.097960] clocksource: timekeeping watchdog on CPU3: hpet wd-wd read-back delay of 82930ns
+[ 5193.098096] clocksource: wd-tsc-wd read-back delay of 377180ns, clock-skew test skipped!
+[ 5329.391981] SBPIPE-MARK 20261214_184634 T18
+[ 5509.386564] SBPIPE-MARK 20261214_184634 T15
+[ 5509.397244] sbpipe_bug_sleeplock: unregistered
+[ 5509.425946] sbpipe_bug_sleeplock: registered sbpipe0..sbpipe1 (major=248, capacity=128) [BUGGY BUILD: sleeps holding lock]
+[ 5529.496878] sbpipe_bug_sleeplock: unregistered
+[ 5529.524517] sbpipe_bug_sleeplock: invalid capacity=10 (allowed 64..1048576)
+[ 5529.561281] sbpipe_bug_sleeplock: invalid capacity=63 (allowed 64..1048576)
+[ 5529.596113] sbpipe_bug_sleeplock: invalid capacity=2000000 (allowed 64..1048576)
+[ 5529.641858] sbpipe_bug_sleeplock: registered sbpipe0..sbpipe1 (major=248, capacity=4096) [BUGGY BUILD: sleeps holding lock]
+[ 5529.659142] SBPIPE-MARK 20261214_184634 T16
+[ 5535.017844] clocksource: timekeeping watchdog on CPU3: hpet wd-wd read-back delay of 61290ns
+[ 5535.018399] clocksource: wd-tsc-wd read-back delay of 130460ns, clock-skew test skipped!
+[ 5579.730914] SBPIPE-MARK 20261214_184634 T14
+[ 5579.748090] sbpipe_bug_sleeplock: unregistered

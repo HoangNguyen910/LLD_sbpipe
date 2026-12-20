@@ -1,0 +1,16 @@
+# kbuild
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+.*.cmd
+modules.order
+Module.symvers
+.tmp_versions/
+# test binaries / logs
+tests/sbtest
+tests/stress
+tests/logs/
+# báo cáo (không đưa lên repo)
+report/
